@@ -72,6 +72,10 @@ BlueVeta Upright provides a product photo rotation detection API that determines
 
 Everything profiled for BlueVeta Upright is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blueveta/](https://apis.io/providers/blueveta/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Upright Detection API](https://apis.io/apis/blueveta/upright-detection-api/) — Product photo rotation detection API offering orientation analysis and correction instructions.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -103,18 +107,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.7** — emerging · rubric 0.28.0 · scored 2026-11-25
+**Kin Score 26.5** — thin · rubric 0.30.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Contract governance | 16.4 |
 | Operational transparency | 9.5 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 57.9 |
+| Access clarity | 65.5 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -140,8 +144,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blueveta/](https://apis.io/providers/blueveta/).
 
